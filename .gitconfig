@@ -1,0 +1,13 @@
+[pull]
+	rebase = true
+[rebase]
+	autoStash = true
+[core]
+	attributesfile = ~/.gitattributes
+	editor = nvim
+[push]
+	useForceIfIncludes = true
+[credential "https://git.heroku.com"]
+	helper = !heroku git:credentials
+[include]
+	path = ~/.gitconfig.local

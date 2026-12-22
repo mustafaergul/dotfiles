@@ -1,0 +1,10 @@
+.DS_Store
+nvim.log
+
+# Private configuration
+.zshrc.local
+.gitconfig.local
+.env
+.env.*
+*.pem
+*.key
